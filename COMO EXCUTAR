@@ -1,0 +1,3 @@
+// PARA EXECUTAR A APLICAÇÃO 
+- ABRA O TERMINAL DO VSCODE
+- DIGITE O COMANDO : python -m streamlit run Assistente.py
